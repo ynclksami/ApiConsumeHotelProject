@@ -1,0 +1,58 @@
+﻿@model UpdateStaffDto
+@{
+    ViewData["Title"] = "EditStaff";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row page-titles mx-0">
+    <div class="col p-md-0">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Ana Sayfa</a></li>
+            <li class="breadcrumb-item active"><a href="#">Personel Düzenleme Paneli</a></li>
+        </ol>
+    </div>
+</div>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title">Personel Düzenleme Paneli</h4>
+                    <div class="basic-form">
+                        <form method="post">
+                            <input type="hidden" asp-for="Id" />
+                            <br />
+                            <label>Personel Adı Soyadı</label>
+                            <input type="text" asp-for="Name" class="form-control">
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                            <br />
+                            <label>Personel Ünvanı</label>
+                            <input type="text" asp-for="Title" class="form-control">
+                            <span asp-validation-for="Title" class="text-danger"></span>
+                            <br />
+                            <label>Sosyal Medya 1</label>
+                            <input type="text" asp-for="SocialMedia1" class="form-control">
+                            <span asp-validation-for="SocialMedia1" class="text-danger"></span>
+                            <br />
+                            <label>Sosyal Medya 2</label>
+                            <input type="text" asp-for="SocialMedia2" class="form-control">
+                            <span asp-validation-for="SocialMedia2" class="text-danger"></span>
+                            <br />
+                            <label>Sosyal Medya 3</label>
+                            <input type="text" asp-for="SocialMedia3" class="form-control">
+                            <span asp-validation-for="SocialMedia3" class="text-danger"></span>
+                            <br />
+                            <label>Görsel</label>
+                            <input type="text" asp-for="Image" class="form-control">
+                            <span asp-validation-for="Image" class="text-danger"></span>
+                            <br />
+                            <button type="submit" class="btn btn-outline-info">Güncelle</button>
+                            <a class="btn btn-outline-dark" href="/Admin/Staff/Index/">İptal</a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

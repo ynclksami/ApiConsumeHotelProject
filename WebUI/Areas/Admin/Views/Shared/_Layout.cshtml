@@ -1,0 +1,22 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+@await Html.PartialAsync("/Areas/Admin/Views/Admin/_head.cshtml")
+<body>
+    @await Html.PartialAsync("/Areas/Admin/Views/Admin/_preloader.cshtml")
+    <div id="main-wrapper">
+        @await Html.PartialAsync("/Areas/Admin/Views/Admin/_navheader.cshtml")
+        @await Html.PartialAsync("/Areas/Admin/Views/Admin/_header.cshtml")
+        @await Html.PartialAsync("/Areas/Admin/Views/Admin/_sidebar.cshtml")
+        <div class="content-body">
+            @RenderBody()
+        </div>
+        @await Html.PartialAsync("/Areas/Admin/Views/Admin/_footer.cshtml")
+    </div>
+    @await Html.PartialAsync("/Areas/Admin/Views/Admin/_script.cshtml")
+</body>
+</html>

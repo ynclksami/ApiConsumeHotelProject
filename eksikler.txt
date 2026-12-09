@@ -1,0 +1,3 @@
+*Rol atamasında hata var
+*Mail gönderme
+*Abone olmada validation hatası
